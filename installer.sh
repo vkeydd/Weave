@@ -1,12 +1,9 @@
 #!/bin/sh
 set -eu
 
-# weave one-line installer (POSIX sh)
-# Usage:
-#   curl -fsSL https://raw.githubusercontent.com/<OWNER>/<REPO>/main/install.sh | sh
-#   curl -fsSL ... | PREFIX=/usr/local sh
+# weave one-line installer 
 
-WEAVE_REPO="${WEAVE_REPO:-<OWNER>/<REPO>}"
+WEAVE_REPO="${WEAVE_REPO:-vkeydd/Weave}"
 WEAVE_REF="${WEAVE_REF:-main}"
 WEAVE_URL="${WEAVE_URL:-https://raw.githubusercontent.com/${WEAVE_REPO}/${WEAVE_REF}/weave.elv}"
 
