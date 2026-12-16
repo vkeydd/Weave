@@ -29,13 +29,13 @@ A tiny, self-contained package weaver for release binaries and repository script
 Using `curl`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/vkeydd/Weave/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/vkeydd/Weave/main/installer.sh | sh
 ```
 
 Using `wget`:
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/vkeydd/Weave/main/install.sh | sh
+wget -qO- https://raw.githubusercontent.com/vkeydd/Weave/main/installer.sh | sh
 ```
 
 To install to a custom prefix (for example `/usr/local`):
