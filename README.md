@@ -203,3 +203,8 @@ Rolling back marks the package as `[held]` in `state.json`:
 | `GITHUB_TOKEN` | *(unset)* | Optional Bearer token for GitHub API rate limits or private repos |
 | `GITLAB_TOKEN` | *(unset)* | Optional `PRIVATE-TOKEN` for GitLab API rate limits or private repos |
 | `CODEBERG_TOKEN` | *(unset)* | Optional token for Codeberg API rate limits or private repos |
+
+
+## License
+
+This project licensed under the [Mozilla Public License 2.0](LICENSE) (`MPL-2.0`).

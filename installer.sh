@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-
+# SPDX-License-Identifier: MPL-2.0
 # weave one-line installer 
 
 WEAVE_REPO="${WEAVE_REPO:-vkeydd/Weave}"

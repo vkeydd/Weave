@@ -1,40 +1,5 @@
 #!/usr/bin/env elvish
-# weave - tiny package weaver for release binaries and scripts, written in Elvish.
-#
-# Sources : github:owner/repo  gitlab:group/repo  codeberg:owner/repo  (or full URLs)
-# Kinds   : release assets (binaries, tar/zip archives, AppImages)
-#           repo files     (bash / POSIX sh / .elv scripts, via path=...)
-# Layout  : $WEAVE_HOME/store/<name>/<version>/...   (versions kept, so rollback is a relink)
-#           $WEAVE_BIN/<link> -> store/...           (default ~/.local/bin)
-#
-# Imperative:
-#   weave add github:BurntSushi/ripgrep rg --bin=rg
-#   weave add codeberg:user/tools mytool --path=scripts/mytool.sh --ref=main
-#   weave update [-n] [name...]      (-n = dry run)
-#   weave rollback <name> [version]
-#   weave list | remove <name>...
-#
-# Declarative (optional) - ~/.config/weave/weave.toml (or .yaml/.yml, needs yq):
-#   [ripgrep]
-#   source = "github:BurntSushi/ripgrep"
-#   bin    = "rg"
-#
-#   [nvim]
-#   source = "github:neovim/neovim"
-#   asset  = "nvim-linux-x86_64\\.tar\\.gz$"
-#   bin    = "nvim"
-#
-#   [mytool]
-#   source = "codeberg:user/tools"
-#   path   = "scripts/mytool.sh"
-#   ref    = "main"
-#   # other keys: tag (pin a release), link, interpreter
-#   weave sync [--prune]
-#
-# Env: WEAVE_HOME WEAVE_BIN WEAVE_CONFIG WEAVE_MANIFEST WEAVE_KEEP (default 3)
-#      GITHUB_TOKEN GITLAB_TOKEN CODEBERG_TOKEN (optional, for rate limits/private repos)
-# Needs: elvish >= 0.21, curl, tar, unzip (for zip), sha256sum, find
-
+# SPDX-License-Identifier: MPL-2.0
 use str
 use re
 use os
