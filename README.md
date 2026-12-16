@@ -24,19 +24,34 @@ A tiny, self-contained package weaver for release binaries and repository script
 
 ## Installation
 
-Make `weave.elv` executable and place or symlink it in your `PATH`:
+### One-Line Installer
+
+Using `curl`:
 
 ```sh
-chmod +x weave.elv
-mkdir -p ~/.local/bin ~/.config/weave
-ln -sf "$(pwd)/weave.elv" ~/.local/bin/weave
+curl -fsSL https://raw.githubusercontent.com/vkeydd/Weave/main/install.sh | sh
 ```
 
-Or install using `install`:
+Using `wget`:
 
 ```sh
-mkdir -p ~/.local/bin ~/.config/weave
-install -m 755 weave.elv ~/.local/bin/weave
+wget -qO- https://raw.githubusercontent.com/vkeydd/Weave/main/install.sh | sh
+```
+
+To install to a custom prefix (for example `/usr/local`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/vkeydd/Weave/main/install.sh | PREFIX=/usr/local sh
+```
+
+### Using GNU Make
+
+Clone the repository and run:
+
+```sh
+make check      # Verify required runtime dependencies
+make install    # Install weave to ~/.local/bin/weave
+make uninstall  # Remove ~/.local/bin/weave
 ```
 
 Make sure `~/.local/bin` (or your custom `WEAVE_BIN`) is included in your `PATH`.
